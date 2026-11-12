@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  background-color: #212529;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.logo h5 {
+  margin: 0;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo img {
+  width: 35px;
+  height: 35px;
+}
+
+.movie-list img {
+  width: 65px;
+  height: 85%;
+  border-radius: 5px;
+}
+
+.calender img {
+  width: 23.5px;
+  height: 23.5px;
+}
+
+.watched-list-movies-stats span {
+  display: flex;
+  align-items: center;
+  gap: 5.5px;
+}
+
+.loader {
+  color: white;
+  font-size: 2.5rem;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
